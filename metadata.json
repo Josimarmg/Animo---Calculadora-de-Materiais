@@ -1,0 +1,6 @@
+{
+  "name": "Animo – Calculadora de Materiais",
+  "description": "Calculadora rápida de materiais para fabricação de itens e evolução do motorhome em Animo (Marcenaria e Fornalha).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
